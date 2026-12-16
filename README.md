@@ -28,4 +28,4 @@ por meio de projetos práticos.
 
 ## Contato
 
-[LinkedIn](link) · [E-mail](mailto:seu-email@exemplo.com)
+[LinkedIn](link) · [E-mail](lucasalexzin0108@gmail.com)
